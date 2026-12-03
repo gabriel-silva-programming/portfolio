@@ -777,3 +777,8 @@ body.light-theme .skills-description {
         color: #0f172a;
     }
 }
+/* Card com um único link (ex.: projeto com código privado) */
+.project-card a:only-of-type {
+    background-color: #3b82f6;
+    border: none;
+}
